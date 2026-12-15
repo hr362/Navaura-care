@@ -3,6 +3,7 @@ User-agent: *
 Allow: /
 Disallow: /thank-you.html
 Disallow: /*.md$
+Disallow: /print/
 
 # AI search and assistant crawlers (allowed so AI tools can find and cite NavAura Care)
 User-agent: OAI-SearchBot
